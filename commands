@@ -1,3 +1,9 @@
+#Add cuda to you path 
+echo 'export PATH=/usr/local/cuda/bin:$PATH' >> ~/.bashrc
+echo 'export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc
+source ~/.bashrc
+
+
 #installation commands 
 sudo apt-get update
 sudo apt-get install -y python3-pip python3-dev git cmake libjpeg-dev libpng-dev libtiff-dev \
@@ -5,3 +11,11 @@ sudo apt-get install -y python3-pip python3-dev git cmake libjpeg-dev libpng-dev
                         libxvidcore-dev libx264-dev libgtk-3-dev libatlas-base-dev \
                         gfortran libhdf5-serial-dev hdf5-tools zlib1g-dev zip libjpeg8-dev \
                         liblapack-dev libblas-dev libcanberra-gtk* pkg-config
+
+
+sudo apt-get install python3-venv
+python3 -m venv yolov-env
+source yolov-env/bin/activate
+
+
+
